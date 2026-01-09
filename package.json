@@ -1,0 +1,28 @@
+{
+  "name": "the-savory-bee",
+  "version": "2.0.0",
+  "description": "Modern website for The Savory Bee - Artisan Food Truck & Bistro",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server",
+    "dev": "http-server -p 8000",
+    "build": "echo 'No build step needed - static site'",
+    "test": "echo 'Testing...'"
+  },
+  "keywords": [
+    "bistro",
+    "food-truck",
+    "restaurant",
+    "website",
+    "artisan",
+    "potlatch",
+    "idaho"
+  ],
+  "author": "The Savory Bee",
+  "license": "All Rights Reserved",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/The-Savory-Bee"
+  },
+  "homepage": "https://www.thesavorybee.com"
+}

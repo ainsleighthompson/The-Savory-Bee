@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - The Savory Bee</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="menu-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="assets/logo.svg" alt="The Savory Bee" class="logo-img">
+                <span>The Savory Bee</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="menu.html" class="nav-link active">Menu</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#location" class="nav-link">Location</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="cart-btn" class="cart-button">🛒 Cart (<span id="cart-count">0</span>)</button>
+                <button id="user-btn" class="btn-order">Sign In</button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Menu Header -->
+        <section class="menu-header">
+            <div class="container">
+                <h1 class="menu-title">Our Menu</h1>
+                <p class="menu-subtitle">Artisan dishes crafted with passion</p>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All Items</button>
+                    <button class="filter-btn" data-filter="breakfast">Breakfast</button>
+                    <button class="filter-btn" data-filter="lunch">Lunch</button>
+                    <button class="filter-btn" data-filter="bowls">Bowls</button>
+                    <button class="filter-btn" data-filter="drinks">Drinks</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Items -->
+        <section class="menu-items-section">
+            <div class="container">
+                <div class="menu-items-grid" id="menu-grid">
+                    <!-- Menu items will be loaded here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section class="reviews-section">
+            <div class="container">
+                <h2 class="section-title">Customer Reviews</h2>
+                <p class="section-subtitle">What our customers are saying</p>
+                <div class="reviews-grid" id="reviews-grid">
+                    <!-- Reviews will be loaded here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 The Savory Bee. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Your Cart</h2>
+            <div class="cart-items" id="cart-items">
+                <p class="empty-cart">Your cart is empty</p>
+            </div>
+            <div class="cart-summary">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cart-total">$0.00</span>
+                </div>
+                <button class="btn btn-primary" id="checkout-btn">Proceed to Checkout</button>
+                <button class="btn btn-secondary" id="close-cart">Continue Shopping</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sign In Modal -->
+    <div id="signin-modal" class="modal">
+        <div class="modal-content signin-form">
+            <span class="close">&times;</span>
+            <h2>Sign In / Create Account</h2>
+            <form id="signin-form">
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required>
+                </div>
+                <div class="form-group">
+                    <label for="name">Full Name (optional)</label>
+                    <input type="text" id="name">
+                </div>
+                <button type="submit" class="btn btn-primary">Sign In</button>
+                <p class="signin-note">Don't have an account? Sign up above!</p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Item Detail Modal -->
+    <div id="item-modal" class="modal">
+        <div class="modal-content item-detail">
+            <span class="close">&times;</span>
+            <div class="item-detail-content">
+                <div class="item-detail-image">
+                    <img id="detail-image" src="" alt="">
+                </div>
+                <div class="item-detail-info">
+                    <h2 id="detail-name"></h2>
+                    <p class="item-price" id="detail-price"></p>
+                    <p class="item-description" id="detail-description"></p>
+                    <div class="item-reviews" id="item-reviews">
+                        <!-- Related reviews will appear here -->
+                    </div>
+                    <div class="add-to-cart-section">
+                        <div class="quantity-selector">
+                            <button id="qty-minus">−</button>
+                            <input type="number" id="quantity" value="1" min="1">
+                            <button id="qty-plus">+</button>
+                        </div>
+                        <button class="btn btn-primary" id="add-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="menu-data.js"></script>
+    <script src="menu-script.js"></script>
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Savory Bee - Artisan Food Truck & Bistro</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="assets/logo.svg" alt="The Savory Bee" class="logo-img">
+                <span>The Savory Bee</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#location" class="nav-link">Location</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <a href="https://thesavorybee.toast.site/order" class="btn-order">Order Now</a>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">Elevated Comfort Food</h1>
+            <p class="hero-subtitle">Artisan dishes crafted with passion in our food truck</p>
+            <div class="hero-buttons">
+                <a href="menu.html" class="btn btn-primary">Order Online</a>
+                <a href="menu.html" class="btn btn-secondary">Explore Menu</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-image-placeholder">🐝</div>
+        </div>
+    </section>
+
+    <!-- Featured Menu Section -->
+    <section class="featured-menu" id="menu">
+        <div class="container">
+            <h2 class="section-title">Signature Selections</h2>
+            <p class="section-subtitle">Try our most beloved dishes</p>
+            
+            <div class="menu-grid">
+                <a href="menu.html#salads" class="menu-card">
+                    <div class="menu-card-image">🥗</div>
+                    <h3>Fresh & Bold</h3>
+                    <p>Creative salads and fresh-pressed juices</p>
+                </a>
+                <a href="menu.html#bowls" class="menu-card">
+                    <div class="menu-card-image">🥙</div>
+                    <h3>Signature Bowls</h3>
+                    <p>Perfectly balanced grain & protein bowls</p>
+                </a>
+                <a href="menu.html#breakfast" class="menu-card">
+                    <div class="menu-card-image">☕</div>
+                    <h3>Morning Specials</h3>
+                    <p>Breakfast served daily from 7am</p>
+                </a>
+                <a href="menu.html#desserts" class="menu-card">
+                    <div class="menu-card-image">🍰</div>
+                    <h3>Desserts</h3>
+                    <p>Sweet treats to finish your meal</p>
+                </a>
+            </div>
+
+            <div class="menu-actions">
+                <a href="menu.html" class="btn btn-primary">Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About The Savory Bee</h2>
+                    <p>We're more than just a food truck—we're a culinary experience on wheels. Located in the heart of Potlatch, Idaho, The Savory Bee brings artisan, made-to-order meals that celebrate local ingredients and bold flavors.</p>
+                    <p>Every dish is crafted with attention to detail, from early morning breakfast specials to satisfying lunch and dinner options.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <span class="feature-icon">✨</span>
+                            <h4>Artisan Quality</h4>
+                            <p>Handcrafted dishes made fresh daily</p>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">🌱</span>
+                            <h4>Quality Ingredients</h4>
+                            <p>Premium, locally-sourced when possible</p>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">⚡</span>
+                            <h4>Quick Service</h4>
+                            <p>Fast without compromising quality</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Hours Section -->
+    <section class="location" id="location">
+        <div class="container">
+            <h2 class="section-title">Visit Us</h2>
+            <div class="location-grid">
+                <div class="location-info">
+                    <h3>📍 Location</h3>
+                    <p class="location-address">170 6th Street<br>Potlatch, Idaho<br>(Next to Harvest Foods)</p>
+                    <a href="https://goo.gl/maps/dK67WLdQ6izHTDtp7" class="btn btn-secondary" target="_blank">Get Directions</a>
+                </div>
+                <div class="hours-info">
+                    <h3>🕐 Hours</h3>
+                    <div class="hours-table">
+                        <div class="hour-row"><span>Monday - Friday</span><span>7:00 am - 6:00 pm</span></div>
+                        <div class="hour-row"><span>Saturday</span><span>8:00 am - 2:00 pm</span></div>
+                        <div class="hour-row"><span>Sunday</span><span>Closed</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-form-wrapper">
+                    <h3>Send us a Message</h3>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="fullName">Full Name</label>
+                            <input type="text" id="fullName" name="fullName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                        <div id="formStatus" class="form-status"></div>
+                    </form>
+                </div>
+                <div class="contact-info-wrapper">
+                    <div class="contact-info-section">
+                        <h3>Direct Contact</h3>
+                        <a href="mailto:thesavorybee@gmail.com" class="contact-link">📧 thesavorybee@gmail.com</a>
+                        <div class="social-links">
+                            <a href="https://www.facebook.com/thesavorybee" class="social-icon">f</a>
+                            <a href="https://www.instagram.com/the_savory_bee/" class="social-icon">📷</a>
+                        </div>
+                    </div>
+                    <div class="contact-info-section catering-info">
+                        <h3>🎉 Catering Services</h3>
+                        <p>Interested in catering for your event?</p>
+                        <p><strong>Contact Jennifer Bowles</strong></p>
+                        <a href="tel:+12088759858" class="contact-link">📞 +1 208-875-9858</a>
+                    </div>
+                    <div class="payment-methods">
+                        <h4>We Accept</h4>
+                        <div class="payment-icons">
+                            <span class="payment-icon">💰 Cash</span>
+                            <span class="payment-icon">🍎 Apple Pay</span>
+                            <span class="payment-icon">💳 Visa & MC</span>
+                            <span class="payment-icon">📱 CashApp</span>
+                            <span class="payment-icon">🅰️ Amex</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="#contact">Catering</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <ul>
+                        <li><a href="https://www.facebook.com/thesavorybee">Facebook</a></li>
+                        <li><a href="https://www.instagram.com/the_savory_bee/">Instagram</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 The Savory Bee. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
